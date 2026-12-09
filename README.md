@@ -1,5 +1,8 @@
 # gemimg
 
+> [!IMPORTANT]
+> This fork is archived and no longer maintained. Use Google's [Gemini API CLI](https://aistudio.google.com/docs/cli) (`gemini-api image`) instead. It supports the current Nano Banana models, masked edits, transparency, upscaling and multi-turn editing.
+
 gemimg is a lightweight Python package for generating and editing images with Google's [Gemini API](https://ai.google.dev) and the [Nano Banana model family](https://deepmind.google/models/gemini/image/). This tool allows you to:
 
 - Create images in many aspect ratios with only a few lines of code!
@@ -9,7 +12,7 @@ gemimg is a lightweight Python package for generating and editing images with Go
 - Utilities for common use cases, such as saving, resizing, and compositing multiple images.
 - Optionally [store the prompt](docs/notebooks/store_prompt_metadata.ipynb) in PNG metadata.
 
-This repository is an actively maintained hard fork of [minimaxir/gemimg](https://github.com/minimaxir/gemimg).
+This repository was a hard fork of [minimaxir/gemimg](https://github.com/minimaxir/gemimg).
 
 Although Nano Banana can be used in [Google AI Studio](https://aistudio.google.com/) or [Google Gemini](https://gemini.google.com/), using gemimg and the Gemini API directly gives you programmatic control and makes complex inputs easier to automate.
 
